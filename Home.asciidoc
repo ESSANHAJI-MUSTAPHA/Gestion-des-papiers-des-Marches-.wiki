@@ -1,0 +1,8 @@
+#Elle gère les tâches suivantes:;
+ * Dossier de construction ;                                   
+ *  Commission technique ;
+ *  Primes Sion ;
+ *  Primes habitués ;
+ *  Les Archives.
+**Remarque:**
+ Ccette application offer une occasion aux utilisateurs de faire une mise à jour des données  et leur transfert vers la base de données « Archive » 
